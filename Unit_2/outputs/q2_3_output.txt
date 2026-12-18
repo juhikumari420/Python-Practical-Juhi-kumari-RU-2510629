@@ -1,0 +1,14 @@
+
++  -  *  /  power  sqrt  log  sin  cos  tan  history  exit
+Choice: Enter number: Result: 5.0
+Audit: operation checked
+
++  -  *  /  power  sqrt  log  sin  cos  tan  history  exit
+Choice: Enter number: Enter second number: Result: 15.0
+Audit: operation checked
+
++  -  *  /  power  sqrt  log  sin  cos  tan  history  exit
+Choice: [('sqrt', 5.0), ('+', 15.0)]
+
++  -  *  /  power  sqrt  log  sin  cos  tan  history  exit
+Choice: 

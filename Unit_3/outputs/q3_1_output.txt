@@ -1,0 +1,12 @@
+
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Show 6.Rate 7.Exit
+Choice: Account no: Account created
+
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Show 6.Rate 7.Exit
+Choice: Account no: Amount: 
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Show 6.Rate 7.Exit
+Choice: Account no: Balance: 500.0 History: ['Deposit 500.0']
+Total accounts: 1 Rate: 5
+
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Show 6.Rate 7.Exit
+Choice: 

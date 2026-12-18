@@ -1,0 +1,20 @@
+
+1.Prime  2.Armstrong/Palindrome  3.GCD/LCM  4.Pyramid  5.Future  6.Exit
+Choice: Enter number: Prime factors: [7]
+Prime
+
+1.Prime  2.Armstrong/Palindrome  3.GCD/LCM  4.Pyramid  5.Future  6.Exit
+Choice: Enter number: Armstrong
+Not Palindrome
+
+1.Prime  2.Armstrong/Palindrome  3.GCD/LCM  4.Pyramid  5.Future  6.Exit
+Choice: Enter number: Enter second number: GCD: 6
+LCM: 36
+
+1.Prime  2.Armstrong/Palindrome  3.GCD/LCM  4.Pyramid  5.Future  6.Exit
+Choice: Enter number:   1 
+ 1 2 1 
+1 2 3 2 1 
+
+1.Prime  2.Armstrong/Palindrome  3.GCD/LCM  4.Pyramid  5.Future  6.Exit
+Choice: 

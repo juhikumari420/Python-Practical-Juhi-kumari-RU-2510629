@@ -1,0 +1,22 @@
+
+1.Recursion  2.Functions  3.Lambda  4.Exit
+Choice: Fibonacci: 0
+Fibonacci: 1
+Fibonacci: 1
+Fibonacci: 2
+Fibonacci: 3
+Factorial: 120
+List sum: 15
+
+1.Recursion  2.Functions  3.Lambda  4.Exit
+Choice: Hello Juhi
+Welcome Juhi
+Total operations: 2
+
+1.Recursion  2.Functions  3.Lambda  4.Exit
+Choice: Enter numbers: Without negatives: [0, 3, 4]
+Evens: [0, 4]
+Squares: [0, 9, 16]
+
+1.Recursion  2.Functions  3.Lambda  4.Exit
+Choice: 

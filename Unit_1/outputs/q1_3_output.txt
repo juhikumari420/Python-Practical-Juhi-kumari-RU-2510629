@@ -1,0 +1,17 @@
+How many students? 
+Student 1
+Roll no: Name: Marks in subject 1 (0-100): Marks in subject 2 (0-100): Marks in subject 3 (0-100): Marks in subject 4 (0-100): 
+Student 2
+Roll no: Name: Marks in subject 1 (0-100): Marks in subject 2 (0-100): Marks in subject 3 (0-100): Marks in subject 4 (0-100): 
+Name           Total   %       Grade
+Asha           341     85.25   A
+Ravi           290     72.50   B
+
+Topper: Asha
+Lowest scorer: Ravi
+Subject 1 average: 77.50
+Subject 2 average: 77.50
+Subject 3 average: 79.00
+Subject 4 average: 81.50
+Passed all subjects: 2
+Ranking: ('Asha', 'Ravi')

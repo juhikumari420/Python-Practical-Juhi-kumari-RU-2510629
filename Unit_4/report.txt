@@ -1,0 +1,7 @@
+Lines: 20
+Words: 100
+Characters: 700
+INFO: 10
+WARNING: 5
+ERROR: 5
+Top 5 words: [('2026-12-17', 20), ('INFO', 10), ('10:00', 5), ('User', 5), ('login', 5)]
